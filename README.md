@@ -7,7 +7,11 @@ Home: https://github.com/jaraco/inflect
 
 Package license: MIT
 
-Summary: Correctly generate plurals, singular nouns, ordinals, indefinite articles; convert numbers to words
+Summary: Generate English plurals, singular nouns, ordinals, and indefinite articles; convert numbers to words
+
+Development: https://github.com/jaraco/inflect
+
+Documentation: https://inflect.readthedocs.io/en/latest/
 
 Current build status
 ====================
